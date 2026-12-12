@@ -1,41 +1,43 @@
-# Rafael Balchuna
-**Analista de Dados | Data Analyst · SQL, Power BI, Python**  
-São Paulo, Brasil · UTC−3 · Português / English
+[![Rafael Balchuna — Data Analytics & Automation · São Paulo, BR](./cover.png)](https://balchuna.github.io/)
 
-[Portfólio em português](https://balchuna.github.io/) · [English portfolio](https://balchuna.github.io/?lang=en) · [LinkedIn](https://www.linkedin.com/in/rafael-balchuna/)
+[**Portfólio PT-BR**](https://balchuna.github.io/) · [**Portfolio EN**](https://balchuna.github.io/?lang=en) · [LinkedIn](https://www.linkedin.com/in/rafael-balchuna/) · [Freelance](https://balchuna.github.io/#contato)
 
-Busco uma vaga remota em análise de dados ou BI. Trabalho com dados de vendas e operações, da coleta por API à validação dos indicadores em SQL e à apresentação em Power BI.
+**Analista de Dados · SQL, Power BI e Python**<br>
+Investigo vendas, entregas e operações. Na IDEA Sistemas Construtivos, desenvolvi uma aplicação que confere planilhas e gera documentos em lote com histórico de emissão. Busco uma posição remota em dados ou BI.
 
-I'm looking for a remote data analyst or BI role. I build repeatable data pipelines, check dashboard figures against SQL queries and explain what the numbers mean for operations teams.
+**Data Analyst · Open to remote roles**<br>
+I analyze sales and delivery performance and automate reporting. For a construction company, I built a Python tool that checks spreadsheet records, generates documents in batches and tracks each run in SQLite.
 
-## Projetos de dados / Data projects
+## Projetos selecionados · Selected work
 
-### Como o atraso se relaciona com a satisfação? / How do late deliveries compare?
+### [01　Olist](https://github.com/Balchuna/painel-ecommerce-macro-br)　/　Power BI · SQL · Python
 
-Analisei **99.441 pedidos da Olist** de 2016 a 2018. Entre as entregas avaliadas, a nota média foi **4,29/5 no prazo e 2,27/5 com atraso**. O painel permite investigar essas diferenças por região.
+**Como o atraso se relaciona com a avaliação da compra?** Entre os 99.441 pedidos analisados, as entregas no prazo tiveram nota média de **4,29/5**. Nas atrasadas, a média foi **2,27/5**.
 
-I combined Brazilian e-commerce orders with public economic data from BCB and IBGE. On-time deliveries averaged **4.29/5**, compared with **2.27/5** for late deliveries. The repository includes the Power BI model and SQL checks.
+On-time deliveries averaged **4.29/5** compared with **2.27/5** for late deliveries. I checked the dashboard figures against SQL queries.
 
-[Explorar painel / Dashboard](https://balchuna.github.io/painel-ecommerce-macro-br/) · [Power BI, SQL & Python](https://github.com/Balchuna/painel-ecommerce-macro-br)
+[Explorar painel](https://balchuna.github.io/painel-ecommerce-macro-br/) · [English dashboard](https://balchuna.github.io/painel-ecommerce-macro-br/?lang=en) · [SQL](https://github.com/Balchuna/painel-ecommerce-macro-br/tree/main/sql)
 
-### O que as vagas de entrada pedem? / Which skills appear in entry-level roles?
+### [02　Radar de vagas](https://github.com/Balchuna/radar-vagas-dados)　/　Python · SQLite · GitHub Actions
 
-Criei um radar para comparar as habilidades mencionadas nas vagas de entrada com as demais vagas de dados. A coleta em Python consulta Greenhouse, Lever e Ashby e atualiza o SQLite sem duplicar anúncios a cada execução.
+**O que as vagas de entrada pedem?** Uma coleta semanal compara as competências mencionadas nos anúncios de 31 empresas. O nível de experiência é inferido pelo título.
 
-The pipeline tracks postings across three job boards. SQL queries compare skill mentions by seniority and GitHub Actions schedules the refresh.
+I built a weekly pipeline across three job boards. I flag jobs with unspecified seniority for review alongside explicitly junior roles.
 
-[Ver radar / Dashboard](https://balchuna.github.io/radar-vagas-dados/) · [Python, SQLite & GitHub Actions](https://github.com/Balchuna/radar-vagas-dados)
+[Ver radar · Live dashboard (PT)](https://balchuna.github.io/radar-vagas-dados/) · [SQL](https://github.com/Balchuna/radar-vagas-dados/blob/master/sql/analises.sql)
 
-### Outros estudos / More work
+### [03　People Analytics](https://github.com/Balchuna/estresse-trabalho-jss)　/　Python · pandas · SciPy
 
-- [Certificações de segurança do trabalho / Safety certifications](https://github.com/Balchuna/painel-certificacoes-sst) — Power BI, DAX, SQLite · dados sintéticos / synthetic data
-- [Estresse no trabalho / Workplace stress](https://github.com/Balchuna/estresse-trabalho-jss) — People Analytics, Python, SciPy
-- [Eva Flights](https://github.com/Balchuna/eva-flights) — React, Node.js, REST APIs
+**Como comparar equipes pequenas sem expor respostas individuais?** Apliquei a Job Stress Scale a 130 respostas sintéticas e agrupei os setores com menos de cinco pessoas.
 
-## Projetos freelance / Freelance work
+I used synthetic survey data to compare two workplaces and grouped small teams to reduce identification risk.
 
-Desenvolvo sites para empresas de serviços e automatizo relatórios em Excel e Python. Para conversar sobre um projeto, [me chame no LinkedIn](https://www.linkedin.com/in/rafael-balchuna/).
+[Notebook](https://github.com/Balchuna/estresse-trabalho-jss/blob/main/analise.ipynb) · [Método · Method](https://github.com/Balchuna/estresse-trabalho-jss#english-summary)
 
-I build websites for service businesses and automate recurring reports. [Tell me about your project](https://www.linkedin.com/in/rafael-balchuna/).
+---
 
-**Exemplos / Website samples** · [Hope Fisioterapia](https://hopefisioterapia.netlify.app/) · [Portfólio Wilton](https://portfolio-wilton.netlify.app/)
+**Outros trabalhos · More work**<br>
+[Certificações SST · Safety dashboard](https://github.com/Balchuna/painel-certificacoes-sst) · [Eva Flights](https://github.com/Balchuna/eva-flights) · [IDEA Central](https://balchuna.github.io/#idea-sst)
+
+**Sites e automação · Websites & automation**<br>
+[Hope Fisioterapia](https://hopefisioterapia.netlify.app/) · [Wilton BJJ](https://portfolio-wilton.netlify.app/) · [Vamos conversar · Get in touch](https://www.linkedin.com/in/rafael-balchuna/)
