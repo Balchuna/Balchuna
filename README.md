@@ -18,7 +18,15 @@ On-time deliveries averaged **4.29/5** compared with **2.27/5** for late deliver
 
 [Explorar painel](https://balchuna.github.io/painel-ecommerce-macro-br/) · [English dashboard](https://balchuna.github.io/painel-ecommerce-macro-br/?lang=en) · [SQL](https://github.com/Balchuna/painel-ecommerce-macro-br/tree/main/sql)
 
-### [02　Radar de vagas](https://github.com/Balchuna/radar-vagas-dados)　/　Python · SQLite · GitHub Actions
+### [02　Sales Intelligence](https://github.com/Balchuna/sales-intelligence)　/　Python · SQLite · SQL
+
+**Quanto cada canal de prospecção rende por hora?** Criei um organizador que compara os primeiros 30 dias após o contato. Incluí o tempo de prospecção e retrabalho no cálculo. A demonstração usa dados fictícios.
+
+I track quotes, partial payments and work hours in SQLite. Separate aggregations keep revised quotes from inflating cash totals.
+
+[Explorar painel · Live demo (PT)](https://balchuna.github.io/sales-intelligence/) · [SQL](https://github.com/Balchuna/sales-intelligence/blob/main/sql/channels.sql)
+
+### [03　Radar de vagas](https://github.com/Balchuna/radar-vagas-dados)　/　Python · SQLite · GitHub Actions
 
 **O que as vagas de entrada pedem?** Uma coleta semanal compara as competências mencionadas nos anúncios de 31 empresas. O nível de experiência é inferido pelo título.
 
@@ -26,7 +34,7 @@ I built a weekly pipeline across three job boards. I flag jobs with unspecified 
 
 [Ver radar · Live dashboard (PT)](https://balchuna.github.io/radar-vagas-dados/) · [SQL](https://github.com/Balchuna/radar-vagas-dados/blob/master/sql/analises.sql)
 
-### [03　People Analytics](https://github.com/Balchuna/estresse-trabalho-jss)　/　Python · pandas · SciPy
+### [04　People Analytics](https://github.com/Balchuna/estresse-trabalho-jss)　/　Python · pandas · SciPy
 
 **Como comparar equipes pequenas sem expor respostas individuais?** Apliquei a Job Stress Scale a 130 respostas sintéticas e agrupei os setores com menos de cinco pessoas.
 
